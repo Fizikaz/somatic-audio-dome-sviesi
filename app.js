@@ -20,20 +20,20 @@
   };
 
   const PRODUCTS = [
-    { id: 'p1', cat: 'Instrumentai', name: 'Tradicinės Kanklės · 12 stygų', format: 'VST3 · AU · Kontakt', price: 39 },
-    { id: 'p2', cat: 'Instrumentai', name: 'Skudučių ansamblis', format: 'VST3 · AU · Kontakt', price: 29 },
-    { id: 'p3', cat: 'Garsovaizdžiai', name: 'Sengirės aušra', format: '60 min · Binaurinis + HOA3', price: 14 },
-    { id: 'p4', cat: 'Garsovaizdžiai', name: 'Lietus per pušų lajas', format: '45 min · 21.2 / 7.1.4 WAV', price: 12 },
-    { id: 'p5', cat: 'Rinkiniai', name: 'Sutartinių balsai · I', format: 'Daugiatakelis AmbiX WAV', price: 24 },
-    { id: 'p6', cat: 'Rinkiniai', name: 'Kupolo akustika (IR)', format: '21.2 IR · 48 kHz / 24-bit', price: 19 }
+    { id: 'p1', cat: 'Instrumentai', name: 'Tradicinės Kanklės · 12 stygų', format: 'VST3 · AU · Kontakt', price: 0 },
+    { id: 'p2', cat: 'Instrumentai', name: 'Skudučių ansamblis', format: 'VST3 · AU · Kontakt', price: 0 },
+    { id: 'p3', cat: 'Garsovaizdžiai', name: 'Sengirės aušra', format: '60 min · Binaurinis + HOA3', price: 0 },
+    { id: 'p4', cat: 'Garsovaizdžiai', name: 'Lietus per pušų lajas', format: '45 min · 21.2 / 7.1.4 WAV', price: 0 },
+    { id: 'p5', cat: 'Rinkiniai', name: 'Sutartinių balsai · I', format: 'Daugiatakelis AmbiX WAV', price: 0 },
+    { id: 'p6', cat: 'Rinkiniai', name: 'Kupolo akustika (IR)', format: '21.2 IR · 48 kHz / 24-bit', price: 0 }
   ];
 
   const SESSIONS = [
-    { id: 's1', day: '5', weekday: 'Šeštadienis', time: '18:00', title: 'Gilusis klausymasis sutemose', price: 35 },
-    { id: 's2', day: '12', weekday: 'Šeštadienis', time: '12:00', title: 'Sutartinių ratas', price: 45 },
-    { id: 's3', day: '19', weekday: 'Šeštadienis', time: '21:00', title: 'Naktinis kupolas · 21.2 erdvė', price: 40 },
-    { id: 's4', day: '27', weekday: 'Sekmadienis', time: '09:00', title: 'Tylos rytas ir žolelių arbata', price: 25 },
-    { id: 's5', day: 'B2B', weekday: 'Pagal datą', time: '18:00', title: 'Privatus seansas komandai (10–20 asm.)', price: 160 }
+    { id: 's1', day: '5', weekday: 'Šeštadienis', time: '18:00', title: 'Gilusis klausymasis sutemose', price: 0 },
+    { id: 's2', day: '12', weekday: 'Šeštadienis', time: '12:00', title: 'Sutartinių ratas', price: 0 },
+    { id: 's3', day: '19', weekday: 'Šeštadienis', time: '21:00', title: 'Naktinis kupolas · 21.2 erdvė', price: 0 },
+    { id: 's4', day: '27', weekday: 'Sekmadienis', time: '09:00', title: 'Tylos rytas ir žolelių arbata', price: 0 },
+    { id: 's5', day: 'Grupė', weekday: 'Pagal datą', time: '18:00', title: 'Grupės klausymosi vakaras (10–20 asm.)', price: 0 }
   ];
 
   /* ------------------------------------------------------------------------
@@ -257,7 +257,7 @@
             <div style="font-family:var(--font-heading);font-size:17px;line-height:1.2;">${p.name}</div>
             <div style="font-size:13px;color:var(--color-neutral-700);">${p.format}</div>
           </div>
-          <span style="font-weight:700;white-space:nowrap;">${p.price} €</span>
+          
           <button type="button" class="btn btn-icon" aria-label="Pašalinti" style="width:34px;height:34px;color:var(--color-accent-700);">✕</button>
         `;
         row.querySelector('button').addEventListener('click', () => {
@@ -268,7 +268,7 @@
         });
         itemsBox.appendChild(row);
       });
-      if (totalEl) totalEl.textContent = sum + ' €';
+      
     }
   }
 
@@ -397,7 +397,7 @@
       const sObj = SESSIONS.find((x) => x.id === sid) || SESSIONS[0];
       if (sid === 's5' && people < 10) people = 12;
       if (peopleVal) peopleVal.textContent = String(people);
-      if (totalVal) totalVal.textContent = (sObj.price * people).toLocaleString('lt-LT') + ' €';
+      
     }
 
     function openBooking(sessionId) {
@@ -511,7 +511,7 @@
       'nav-sutartines': 'Sutartinės',
       'nav-klausymasis': 'Deep Listening',
       'nav-programa': 'Program',
-      'nav-parduotuve': 'Store',
+      'nav-parduotuve': 'Library',
       'nav-lankytis': 'Visit',
       'nav-book': 'Reserve',
       'hero-kicker': 'Spatial Sound Sanctuary · Lithuanian Old-Growth Pine Forest',
@@ -522,8 +522,8 @@
       'sec2-title': 'A dome among pines where sound becomes a place.',
       'prog-kicker': 'Seasonal Program',
       'prog-title': 'Upcoming sessions',
-      'store-kicker': 'Digital Acoustic Storefront',
-      'store-title': 'Bring the forest home.',
+      'store-kicker': 'Sound Library',
+      'store-title': 'Listen to the forest.',
       'visit-kicker': 'Visit',
       'visit-title': 'The path to the dome leads through moss and pines.'
     };

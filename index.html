@@ -30,7 +30,7 @@
         <a href="#sutartines" data-i18n="nav-sutartines">Sutartinės</a>
         <a href="#klausymasis" data-i18n="nav-klausymasis">Gilusis klausymasis</a>
         <a href="#programa" data-i18n="nav-programa">Programa</a>
-        <a href="#parduotuve" data-i18n="nav-parduotuve">Parduotuvė</a>
+        <a href="#parduotuve" data-i18n="nav-parduotuve">Biblioteka</a>
         <a href="#lankytis" data-i18n="nav-lankytis">Lankytis</a>
       </div>
 
@@ -39,10 +39,7 @@
         <button type="button" data-lang="en">EN</button>
       </div>
 
-      <button type="button" id="open-cart-btn" class="btn btn-icon cart-btn" aria-label="Atverti krepšelį">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-        <span id="cart-count-badge" class="cart-badge" hidden>0</span>
-      </button>
+      
 
       <button type="button" class="btn btn-primary header-book-btn" data-open-booking="s1" data-i18n="nav-book">Rezervuoti</button>
 
@@ -58,7 +55,7 @@
       <a href="#sutartines">Sutartinės</a>
       <a href="#klausymasis">Gilusis klausymasis</a>
       <a href="#programa">Programa</a>
-      <a href="#parduotuve">Parduotuvė</a>
+      <a href="#parduotuve">Biblioteka</a>
       <a href="#lankytis">Lankytis</a>
       <button type="button" class="btn btn-primary" data-open-booking="s1" style="align-self:flex-start;margin-top:10px;">Rezervuoti seansą</button>
     </div>
@@ -71,7 +68,7 @@
     <a href="#sutartines" data-side-dot aria-label="Sutartinės" title="Sutartinės"></a>
     <a href="#klausymasis" data-side-dot aria-label="Gilusis klausymasis" title="Gilusis klausymasis"></a>
     <a href="#programa" data-side-dot aria-label="Programa" title="Programa"></a>
-    <a href="#parduotuve" data-side-dot aria-label="Parduotuvė" title="Parduotuvė"></a>
+    <a href="#parduotuve" data-side-dot aria-label="Biblioteka" title="Biblioteka"></a>
     <a href="#lankytis" data-side-dot aria-label="Lankytis" title="Lankytis"></a>
   </div>
 
@@ -356,7 +353,7 @@
     </div>
 
     <!-- ====================================================================
-         06 · PROGRAMA (#PROGRAMA — UPCOMING SESSIONS & B2B TEAMS)
+         06 · PROGRAMA (#PROGRAMA — UPCOMING SESSIONS & GROUPS)
          ==================================================================== -->
     <section id="programa" class="section-pad">
       <div class="max-wrap">
@@ -381,8 +378,6 @@
               <div style="font-size:14.5px;color:var(--color-neutral-700);margin-top:4px;">120 min · vedama praktika gulint, sutartinių ir sengirės erdvinė kompozicija</div>
             </div>
             <div style="display:flex;align-items:center;justify-content:flex-end;gap:16px;flex-wrap:wrap;">
-              <span style="font-size:13px;color:var(--color-accent-2-700);font-weight:700;">Liko 6 vietos</span>
-              <span style="font-family:var(--font-heading);font-size:22px;">35 €</span>
               <button type="button" class="btn btn-primary" data-open-booking="s1">Rezervuoti</button>
             </div>
           </div>
@@ -397,8 +392,6 @@
               <div style="font-size:14.5px;color:var(--color-neutral-700);margin-top:4px;">3 val. · gyvo daugiabalsio giedojimo ir klausymosi dirbtuvės, muzikinės patirties nereikia</div>
             </div>
             <div style="display:flex;align-items:center;justify-content:flex-end;gap:16px;flex-wrap:wrap;">
-              <span style="font-size:13px;color:var(--color-accent-2-700);font-weight:700;">Liko 9 vietos</span>
-              <span style="font-family:var(--font-heading);font-size:22px;">45 €</span>
               <button type="button" class="btn btn-primary" data-open-booking="s2">Rezervuoti</button>
             </div>
           </div>
@@ -413,25 +406,21 @@
               <div style="font-size:14.5px;color:var(--color-neutral-700);margin-top:4px;">150 min · vakarinis klausymasis visiškoje sengirės tamsoje ir lauko įrašų pažintis</div>
             </div>
             <div style="display:flex;align-items:center;justify-content:flex-end;gap:16px;flex-wrap:wrap;">
-              <span style="font-size:13px;color:var(--color-accent-700);font-weight:700;">Liko 3 vietos</span>
-              <span style="font-family:var(--font-heading);font-size:22px;">40 €</span>
               <button type="button" class="btn btn-primary" data-open-booking="s3">Rezervuoti</button>
             </div>
           </div>
 
           <div class="session-row">
             <div style="display:flex;align-items:center;gap:16px;">
-              <span class="session-date-pill" style="background:var(--color-accent-2-200);"><span style="font-family:var(--font-heading);font-size:17px;color:var(--color-accent-2-900);">B2B</span></span>
+              <span class="session-date-pill" style="background:var(--color-accent-2-200);"><span style="font-family:var(--font-heading);font-size:15px;color:var(--color-accent-2-900);">Grupė</span></span>
               <span style="font-size:14.5px;color:var(--color-neutral-700);">Komandoms<br><strong style="color:var(--color-text);">Pagal datą</strong></span>
             </div>
             <div>
-              <div style="font-family:var(--font-heading);font-size:22px;line-height:1.18;">Privati komandos kognityvinės higienos sesija</div>
-              <div style="font-size:14.5px;color:var(--color-neutral-700);margin-top:4px;">3–4 val. · 10–20 asm. uždaras vakaras be telefonų su PVM sąskaita ir anonimine HRV suvestine</div>
+              <div style="font-family:var(--font-heading);font-size:22px;line-height:1.18;">Grupės klausymosi vakaras</div>
+              <div style="font-size:14.5px;color:var(--color-neutral-700);margin-top:4px;">3–4 val. · 10–20 asm. uždaras vakaras be telefonų su anonimine HRV suvestine</div>
             </div>
             <div style="display:flex;align-items:center;justify-content:flex-end;gap:16px;flex-wrap:wrap;">
-              <span style="font-size:13px;color:var(--color-accent-2-700);font-weight:700;">10 % vietų rezidentams &lt;29 m.</span>
-              <span style="font-family:var(--font-heading);font-size:22px;">nuo 150 € <span style="font-family:var(--font-body);font-size:12px;font-weight:500;">/ asm.</span></span>
-              <button type="button" class="btn btn-secondary" data-open-booking="s5">Užklausti komandai</button>
+              <button type="button" class="btn btn-secondary" data-open-booking="s5">Užklausti grupei</button>
             </div>
           </div>
         </div>
@@ -445,8 +434,8 @@
       <div class="max-wrap">
         <div class="two-col-split" style="align-items:end;margin-bottom:36px;">
           <div>
-            <div class="kicker-warm" data-i18n="store-kicker">Skaitmeninė parduotuvė</div>
-            <h2 style="font-size:clamp(36px,4.5vw,62px);text-wrap:balance;" data-i18n="store-title">Parsinešk mišką namo.</h2>
+            <div class="kicker-warm" data-i18n="store-kicker">Garsų biblioteka</div>
+            <h2 style="font-size:clamp(36px,4.5vw,62px);text-wrap:balance;" data-i18n="store-title">Paklausyk miško.</h2>
           </div>
           <p style="max-width:480px;color:var(--color-neutral-700);font-size:16.5px;">
             Skaitmeniniai instrumentai, įrašyti iš rankų darbo kanklių ir skudučių, kupolo impulsų atsakai bei erdviniai sengirės garsovaizdžiai. Paspausk <strong>▸</strong> ant kortelės ir pasiklausyk tikros ištraukos.
@@ -477,10 +466,6 @@
               </div>
               <h3 class="product-card-title">Tradicinės Kanklės · 12 stygų</h3>
               <p class="product-card-desc">Dvylikastygės kanklės, įrašytos kupole artimu ir ambisoniniu mikrofonu. Simpatinių stygų rezonansas ir sutartinių sekundų režimas.</p>
-              <div class="product-card-foot">
-                <span style="font-family:var(--font-heading);font-size:24px;">39 €</span>
-                <button type="button" class="btn btn-primary" data-add-product="p1">Į krepšelį</button>
-              </div>
             </div>
           </article>
 
@@ -497,10 +482,6 @@
               </div>
               <h3 class="product-card-title">Skudučių ansamblis</h3>
               <p class="product-card-desc">Penki uosiniai skudučiai ir jų gyvas kvėpavimas. Groja pavieniui arba automatiškai pindami sutartinių ritminę pynę.</p>
-              <div class="product-card-foot">
-                <span style="font-family:var(--font-heading);font-size:24px;">29 €</span>
-                <button type="button" class="btn btn-primary" data-add-product="p2">Į krepšelį</button>
-              </div>
             </div>
           </article>
 
@@ -517,10 +498,6 @@
               </div>
               <h3 class="product-card-title">Sengirės aušra</h3>
               <p class="product-card-desc">Vienos gegužės aušros valanda: bundantys strazdai, tolimas genys ir šiltas vėjas šimtamečių pušų lajose.</p>
-              <div class="product-card-foot">
-                <span style="font-family:var(--font-heading);font-size:24px;">14 €</span>
-                <button type="button" class="btn btn-primary" data-add-product="p3">Į krepšelį</button>
-              </div>
             </div>
           </article>
 
@@ -537,10 +514,6 @@
               </div>
               <h3 class="product-card-title">Lietus per pušų lajas</h3>
               <p class="product-card-desc">Lėtas vasaros lietus, girdimas iš sauso kupolo vidaus. Sukurta giliam susikaupimui, darbui ir ramiam miegui.</p>
-              <div class="product-card-foot">
-                <span style="font-family:var(--font-heading);font-size:24px;">12 €</span>
-                <button type="button" class="btn btn-primary" data-add-product="p4">Į krepšelį</button>
-              </div>
             </div>
           </article>
 
@@ -557,10 +530,6 @@
               </div>
               <h3 class="product-card-title">Sutartinių balsai · I</h3>
               <p class="product-card-desc">Dvidešimt dvejinių ir trejinių sutartinių, įrašytų atskirais balsų takeliais kūrybiniam miksavimui ir kino muzikai.</p>
-              <div class="product-card-foot">
-                <span style="font-family:var(--font-heading);font-size:24px;">24 €</span>
-                <button type="button" class="btn btn-primary" data-add-product="p5">Į krepšelį</button>
-              </div>
             </div>
           </article>
 
@@ -577,10 +546,6 @@
               </div>
               <h3 class="product-card-title">Kupolo akustika (IR)</h3>
               <p class="product-card-desc">Tikslūs konvoliuciniai impulsų atsakai iš 16 kupolo erdvės taškų – perkelk bet kurį savo instrumentą į mūsų miško kupolą.</p>
-              <div class="product-card-foot">
-                <span style="font-family:var(--font-heading);font-size:24px;">19 €</span>
-                <button type="button" class="btn btn-primary" data-add-product="p6">Į krepšelį</button>
-              </div>
             </div>
           </article>
         </div>
@@ -701,7 +666,7 @@
         </div>
 
         <div class="footer-col">
-          <span style="color:var(--color-neutral-100);font-weight:700;margin-bottom:4px;">Parduotuvė</span>
+          <span style="color:var(--color-neutral-100);font-weight:700;margin-bottom:4px;">Biblioteka</span>
           <a href="#parduotuve">Instrumentai (VST3 / AU)</a>
           <a href="#parduotuve">Garsovaizdžiai (HOA3)</a>
           <a href="#parduotuve">Impulsų atsakai (IR)</a>
@@ -741,32 +706,6 @@
   </footer>
 
   <!-- ======================================================================
-       SHOPPING CART DRAWER
-       ====================================================================== -->
-  <div id="cart-drawer-overlay" class="drawer-overlay" aria-hidden="true">
-    <aside class="cart-drawer" role="dialog" aria-label="Krepšelis">
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;">
-        <h3 style="font-size:28px;">Krepšelis</h3>
-        <button type="button" id="close-cart-btn" class="btn btn-icon btn-secondary" aria-label="Uždaryti">✕</button>
-      </div>
-      <p id="cart-empty-msg" style="color:var(--color-neutral-700);">
-        Kol kas tuščia. Pasiklausyk garsovaizdžių ar instrumentų ir išsirink tą, kuris tinka tavo kūrybai ar namams.
-      </p>
-      <div id="cart-items-list" style="display:flex;flex-direction:column;gap:12px;flex:1;overflow:auto;"></div>
-      <div id="cart-footer-box" hidden style="border-top:1px solid var(--color-divider);padding-top:18px;margin-top:18px;">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;">
-          <span>Iš viso</span>
-          <span id="cart-total-val" style="font-family:var(--font-heading);font-size:28px;">0 €</span>
-        </div>
-        <button type="button" id="cart-checkout-btn" class="btn btn-primary" style="width:100%;padding:15px;font-size:16px;">Apmokėti ir atsisiųsti</button>
-        <p style="font-size:12.5px;color:var(--color-neutral-700);margin-top:12px;">
-          Failai ir PVM sąskaita faktūra pristatomi iškart po apmokėjimo. Formatai: WAV 48 kHz / 24-bit, VST3 / AU, binaurinis ir AmbiX.
-        </p>
-      </div>
-    </aside>
-  </div>
-
-  <!-- ======================================================================
        SESSION BOOKING MODAL
        ====================================================================== -->
   <div id="booking-modal-overlay" class="modal-overlay" aria-hidden="true">
@@ -781,11 +720,11 @@
           <div>
             <label for="b-session" style="display:block;font-size:13px;color:var(--color-neutral-700);margin-bottom:6px;">Pasirink seansą</label>
             <select id="b-session" class="input-pill">
-              <option value="s1">Šeštadienis, 18:00 — Gilusis klausymasis sutemose (35 €)</option>
-              <option value="s2">Šeštadienis, 12:00 — Sutartinių ratas ir kanklės (45 €)</option>
-              <option value="s3">Šeštadienis, 21:00 — Naktinis kupolas · 21.2 sfera (40 €)</option>
-              <option value="s4">Sekmadienis, 09:00 — Tylos rytas ir arbata (25 €)</option>
-              <option value="s5">B2B / Komandai — Privatus seansas 10–20 asm. (160 €/asm.)</option>
+              <option value="s1">Šeštadienis, 18:00 — Gilusis klausymasis sutemose</option>
+              <option value="s2">Šeštadienis, 12:00 — Sutartinių ratas ir kanklės</option>
+              <option value="s3">Šeštadienis, 21:00 — Naktinis kupolas · 21.2 sfera</option>
+              <option value="s4">Sekmadienis, 09:00 — Tylos rytas ir arbata</option>
+              <option value="s5">Grupei — klausymosi vakaras 10–20 asm.</option>
             </select>
           </div>
 
@@ -809,7 +748,7 @@
           </div>
 
           <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px;">
-            <span id="b-total-val" style="font-family:var(--font-heading);font-size:26px;">70 €</span>
+            <span></span>
             <div style="display:flex;gap:8px;">
               <button type="button" class="btn btn-secondary" data-close-booking>Atšaukti</button>
               <button type="submit" class="btn btn-primary">Patvirtinti</button>
